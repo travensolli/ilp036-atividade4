@@ -1,0 +1,29 @@
+{
+  "name": "ilp036-atividade4",
+  "version": "1.0.0",
+  "description": "Cinco exercicios em TypeScript sobre funcoes como valor, tipos de funcao, funcoes como parametro e callbacks nomeados e inline, verificados em modo estrito.",
+  "keywords": [
+    "typescript",
+    "callbacks",
+    "funcoes",
+    "higher-order-functions",
+    "arrow-functions"
+  ],
+  "author": "Gabriel Travensolli",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "um": "tsc && node ./dist/um",
+    "dois": "tsc && node ./dist/dois",
+    "tres": "tsc && node ./dist/tres",
+    "quatro": "tsc && node ./dist/quatro",
+    "cinco": "tsc && node ./dist/cinco"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
